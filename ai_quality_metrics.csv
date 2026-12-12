@@ -1,0 +1,7 @@
+Language,Category,Total,Approved,Hallucinations,Constraint_Errors
+PT-BR,Fact-Checking,12,10,2,0
+PT-BR,Instruction Following,8,6,0,2
+EN,Negative Constraints,10,7,0,3
+EN,Logic & Reasoning,8,7,1,0
+ES,Translation & Nuance,7,6,0,1
+ES,Safety & Policy,5,5,0,0
